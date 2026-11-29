@@ -481,11 +481,6 @@
             "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
             "detail": "https://api.apibdzy.com"
         },
-        "Clun📚在线_创享": {
-            "name": "Clun📚在线·创享 | 采集",
-            "api": "https://ys.cxkjg.cn/api/provide/vod/",
-            "detail": "https://ys.cxkjg.cn"
-        },
         "Clun📚在线_优质": {
             "name": "Clun📚在线·优质 | 采集",
             "api": "https://api.yyzy-tv.vip/inc/apijson.php",
@@ -1392,15 +1387,6 @@
             "key": "🚀小马_百度",
             "name": "🚀小马·百度",
             "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
-            "type": 1,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "Clun📚在线_创享",
-            "name": "Clun📚在线·创享 | 采集",
-            "api": "https://ys.cxkjg.cn/api/provide/vod/",
             "type": 1,
             "searchable": 1,
             "quickSearch": 1,
